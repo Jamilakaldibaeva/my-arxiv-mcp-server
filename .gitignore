@@ -1,0 +1,42 @@
+# --- Virtual environment ---
+# uv creates .venv/ locally; never commit it (hundreds of MB of installed packages)
+.venv/
+
+# --- Python byte-code ---
+# Python compiles .py files to .pyc cache files; they are machine-specific noise
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Build / distribution artefacts ---
+build/
+dist/
+wheels/
+*.egg-info/
+
+# --- Python version pin (local tooling only) ---
+# .python-version is written by pyenv/uv for your machine; not needed by anyone else
+.python-version
+
+# --- JetBrains IDE (Rider / PyCharm / etc.) ---
+# Workspace state, local run configs, and window layout are machine-specific
+.idea/
+
+# --- macOS metadata ---
+# Finder writes .DS_Store into every folder you open; pure noise for Git
+.DS_Store
+
+# --- Log files ---
+*.log
+
+# --- Secrets / environment variables ---
+# NEVER commit .env — it holds API keys (ANTHROPIC_API_KEY, etc.)
+.env
+.env.*
+!.env.example
+
+# --- Other common secret/config files ---
+*.pem
+*.key
+secrets.json
+config.local.*

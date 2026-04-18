@@ -1,0 +1,10 @@
+[project]
+name = "arxiv-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.96.0",
+    "arxiv>=3.0.0",
+    "fastmcp>=3.2.4",
+]
